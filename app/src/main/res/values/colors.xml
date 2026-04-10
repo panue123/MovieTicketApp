@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Modern Cinema Theme (Red & Dark) -->
+    <color name="bg_color">#0F1014</color>
+    <color name="bg_surface">#1A1D24</color>
+    <color name="card_bg">#252932</color>
+    <color name="card_bg_2">#2D323E</color> <!-- Bổ sung màu này để sửa lỗi Build -->
+    <color name="primary_color">#E50914</color> <!-- Netflix/CGV Red -->
+    <color name="primary_dark">#B20710</color>
+    <color name="accent_blue">#54A7FF</color>
+    
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#9CA3AF</color>
+    <color name="text_hint">#4B5563</color>
+    
+    <color name="seat_available">#374151</color>
+    <color name="seat_selected">#E50914</color>
+    <color name="seat_booked">#1F2937</color>
+    
+    <color name="success_green">#10B981</color>
+    <color name="divider">#2D323E</color>
+</resources>
